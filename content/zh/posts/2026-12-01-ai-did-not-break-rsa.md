@@ -136,10 +136,13 @@ CIRG 由 21 位密码学家以个人身份组成，包括 Dan Boneh、Chris Peik
 - Eric Lu, [Factoring RSA-260](https://cognition.com/blog/factoring-rsa-260)
 - Paul Zimmermann, [Integer factoring records](https://members.loria.fr/PZimmermann/records/factor.html)
 - Anthropic, [格密码论文与 Lean 形式化（GitHub）](https://github.com/anthropics/formal-math/tree/main/lattices)
-- Anthropic 在 X 上的[发布说明](https://x.com/AnthropicAI/status/2127538548119339339)
 - CIRG, [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)
-- Reuters, [German cybersecurity agency examines claim RSA-2048 encryption was cracked](https://ca.news.yahoo.com/german-cybersecurity-agency-examines-claim-144703637.html)
 - Apple Security Research, [iMessage with PQ3](https://security.apple.com/blog/imessage-pq3/)
-- Signal, [PQXDH](https://signal.org/blog/pqxdh/)、[SPQR](https://signal.org/blog/spqr/)
-- Google Security Blog, [A new path for Kyber on the web](https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html)
 - Cloudflare, [Post-quantum roadmap](https://blog.cloudflare.com/post-quantum-roadmap/)
+
+以下来源在国内可能无法直接访问，只列出处：
+
+- Anthropic 在 X（Twitter）上的发布说明，2026 年 11 月 30 日
+- Reuters, "German cybersecurity agency examines claim RSA-2048 encryption was cracked", 2026 年 11 月 30 日
+- Signal 官方博客, "Quantum Resistance and the Signal Protocol"（PQXDH，2023 年 9 月）、"Signal Protocol and Post-Quantum Ratchets"（SPQR，2025 年 10 月）
+- Google Security Blog, "A new path for Kyber on the web", 2024 年 9 月
