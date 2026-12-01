@@ -136,10 +136,10 @@ In this news cycle, "AI broke RSA" is false, but AI really is changing cryptogra
 - Eric Lu, [Factoring RSA-260](https://cognition.com/blog/factoring-rsa-260)
 - Paul Zimmermann, [Integer factoring records](https://members.loria.fr/PZimmermann/records/factor.html)
 - Anthropic, [lattice papers and Lean formalization (GitHub)](https://github.com/anthropics/formal-math/tree/main/lattices)
-- Anthropic's [announcement on X](https://x.com/AnthropicAI/status/2127538548119339339)
 - CIRG, [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)
-- Reuters, [German cybersecurity agency examines claim RSA-2048 encryption was cracked](https://ca.news.yahoo.com/german-cybersecurity-agency-examines-claim-144703637.html)
 - Apple Security Research, [iMessage with PQ3](https://security.apple.com/blog/imessage-pq3/)
-- Signal, [PQXDH](https://signal.org/blog/pqxdh/), [SPQR](https://signal.org/blog/spqr/)
-- Google Security Blog, [A new path for Kyber on the web](https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html)
 - Cloudflare, [Post-quantum roadmap](https://blog.cloudflare.com/post-quantum-roadmap/)
+- Anthropic, announcement on X, November 30, 2026
+- Reuters, "German cybersecurity agency examines claim RSA-2048 encryption was cracked", November 30, 2026
+- Signal blog, "Quantum Resistance and the Signal Protocol" (PQXDH, September 2023) and "Signal Protocol and Post-Quantum Ratchets" (SPQR, October 2025)
+- Google Security Blog, "A new path for Kyber on the web", September 2024
