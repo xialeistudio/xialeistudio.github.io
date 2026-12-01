@@ -139,9 +139,6 @@ CIRG 由 21 位密码学家以个人身份组成，包括 Dan Boneh、Chris Peik
 - CIRG, [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)
 - Apple Security Research, [iMessage with PQ3](https://security.apple.com/blog/imessage-pq3/)
 - Cloudflare, [Post-quantum roadmap](https://blog.cloudflare.com/post-quantum-roadmap/)
-
-以下来源在国内可能无法直接访问，只列出处：
-
 - Anthropic 在 X（Twitter）上的发布说明，2026 年 11 月 30 日
 - Reuters, "German cybersecurity agency examines claim RSA-2048 encryption was cracked", 2026 年 11 月 30 日
 - Signal 官方博客, "Quantum Resistance and the Signal Protocol"（PQXDH，2023 年 9 月）、"Signal Protocol and Post-Quantum Ratchets"（SPQR，2025 年 10 月）
