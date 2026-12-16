@@ -84,8 +84,9 @@ params:
     google:
       id: G-EC3XLVSGKV
       # SiteVerificationTag: xxx
+    # 博客改用 Cloudflare Web Analytics（ddhigh.com 区域自动注入，无需代码）；Umami Cloud 免费额度留给 Examify
     umami:
-      enable: true
+      enable: false
       website_id: a020c1ea-926c-4695-aadf-d1eee2d31191
       url: https://cloud.umami.is/script.js
       domains: www.ddhigh.com
