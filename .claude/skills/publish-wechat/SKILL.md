@@ -53,6 +53,10 @@ python3 -I .claude/skills/publish-wechat/scripts/prepare.py "" <scratchpad>/wech
 **排版只用 doocs**（字体、标题样式是用户在 doocs 里设好的，公众号上的版式以它为准）。不要用 `scripts/render.py`：它的字体和 doocs 不一致，而且粘贴进公众号后代码块里的空格会丢（`ErrInvalidArgs ErrorKind` 变成 `ErrInvalidArgsErrorKind`）。
 
 1. 新开标签页打开 https://doocs.gitee.io/md/ （编辑区里是上一篇的内容，直接覆盖即可，样式设置不受影响）。
+   - **先核对样式**：doocs 的设置存在浏览器本地，换电脑或清缓存后会回到默认（经典蓝、16px），必须先恢复成下面这套，和已发表文章保持一致：
+     主题"经典"、字体"衬线"、字号 14px、行距 1.75、段间距 1×、主题色"翡翠绿"(#009874)、代码主题 a11y-dark、Mac 样式开、行号开、标题 H2 默认；
+     自定义 CSS（样式 → 自定义 CSS）整段替换为 `.claude/skills/publish-wechat/doocs-custom.css`（H2 圆角胶囊、正文 #3f3f3f）。
+   - 核对方法：预览区 H2 是绿色圆角胶囊、代码块背景 #2b2b2b 带行号。拿不准就打开一篇已发表的文章，对比 `#js_content` 里 h2、p 的 inline style。
 2. **紧接着**执行 `pbcopy < <scratchpad>/wechat/wechat.md`，马上在编辑区 Cmd+A、Cmd+V。剪贴板可能被用户中途复制的内容覆盖，粘贴后看一眼开头是不是这篇文章，不是就重新 pbcopy 再粘贴。
 3. Cmd+End 跳到末尾，另起一行输入 `封面图：<作者> / Unsplash`。
 4. 点右上角"**复制**"，看到"已复制渲染后的内容到剪贴板"后，马上进行第 4 步的粘贴。
