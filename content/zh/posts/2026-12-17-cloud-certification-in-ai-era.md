@@ -1,5 +1,5 @@
 ---
-title: "AI 时代还要考云认证吗：证书的用处没变，备考的方式变了"
+title: "AI 时代还要考云认证吗：考试正在从“记住”转向“判断”"
 date: 2026-12-17T08:00:00+08:00
 slug: cloud-certification-in-ai-era
 categories:
@@ -11,94 +11,158 @@ tags:
 - AI
 ---
 
-把一道 AWS 解决方案架构师（SAA）的考题丢给现在的大模型，它多半能答对，还能把每个选项为什么对、为什么错讲得头头是道。我这段时间在整理一个云认证练习题库，两千多道题，其中相当一部分让大模型在看不到答案的情况下独立作答，用来交叉校验，大部分题它都答对了。
+把一道 AWS 认证题丢给大模型，它多半能答对，还能把每个选项讲得头头是道。于是越来越多人问：既然 AI 都会，还花一两个月、上千块钱去考证，图什么？
 
-于是一个很自然的问题：如果 AI 都能答对，人还花一两个月去考这张证书，意义在哪里？
+先说结论：**证书没有过时，但它证明的东西在变。** 厂商自己比考生更早意识到这个问题。微软 2023 年起允许考生在考试中查阅官方文档；AWS 2026 年改版的几门考试，把生成式 AI 和 AI 辅助开发写进了考纲，还推出了专门考“业务判断”的认证。单纯记住服务知识的价值在下降，考试正在转向考你会不会判断。而在雇主和合作伙伴计划那边，证书的门槛作用基本没变。
 
-我的看法是：AI 确实削弱了证书的一部分意义，但削弱的恰好是原本就不那么重要的那部分。证书在求职和业务上的用处基本没变，变的是怎么准备它。
+本文分四部分：AI 答认证题到底有多准；厂商怎么改考试；证书在雇主那里还值多少；最后按不同处境说该怎么做。
 
 <!--more-->
 
-## AI 削弱了什么
+| 问题 | 简短回答 |
+|---|---|
+| AI 能答对认证题吗 | 选择题大多能答对，但要求说明理由时成绩明显下降，细节上也会出错 |
+| 厂商怎么应对 | 微软允许考试中查文档；AWS 把 AI 写进考纲、增加考判断的题型和认证 |
+| 雇主还看证书吗 | 看。合作伙伴等级直接要求持证人数；雇主调查普遍认可，但数据多来自考试行业 |
+| 还值得考吗 | 有明确用途就值得，备考重点要从背答案转向理解和判断 |
 
-云认证考试本质上是选择题。过去它能证明一件事：你脑子里装着足够多的云服务知识，遇到一个场景能想起该用什么。
+## 一、AI 答认证题到底有多准
 
-这件事在 AI 时代确实不那么值钱了。工作中遇到“跨地域容灾该选什么方案”“这个查询该用哪个数据库”，问一下 AI，几秒钟就有一个八九不离十的答案。面试官也清楚这一点，单纯“背得多”已经说明不了太多问题。
+### 公开的测试不多，但趋势清楚
 
-如果你考认证的唯一目的是证明自己“知道很多服务”，那这个目的确实变弱了。
+几大模型在 AWS、Azure、Google Cloud 正式考试上的成绩，目前没有厂商或论文正式公布过，能找到的是一些间接证据：
 
-## 没有被削弱的三件事
+- **2023 年 1 月**，德国 AWS 合作伙伴 tecRacer 用 ChatGPT 做 SAA 题：官方 10 道样题答对 8 道，第三方 65 道练习题答对 41 道（63%），作者的结论是“低于 72% 的及格线”。
+- **2023 年 5 月**的一篇 arXiv 论文，用 1149 种职业认证的题目测试 GPT-3，它在其中 39% 的认证上答对了七成以上。
+- **2025 年**，亚马逊的研究者在 NeurIPS 研讨会上发表了一项研究：用 500 道从公开资料整理的 AWS 相关题目测试 21 个大模型，只看选项时成绩不错；但要求模型同时写出推理过程、并按推理是否正确来计分时，分数下降了 10 到 45 个百分点。
 
-### 它仍然是一道门槛
+把时间线连起来看：三年前的模型还考不过 SAA，现在的模型做选择题已经很少出错。但第三项研究提示了一个关键区别：**选对答案，和知道为什么选它，是两回事。** 选择题给了四个选项，模型可以靠排除和相似度猜对；要它把理由讲清楚，短板就暴露出来了。
 
-很多场景下，证书的作用不是证明你有多厉害，而是让你进入候选名单。
+### 一个小实验：两个模型都没发现的错误
 
-- **招聘筛选。** 简历多的时候，HR 和初筛系统会用证书当关键词。对转行、应届、刚接触云的人来说，这往往是最容易拿到的可验证信号。
-- **乙方和合作伙伴。** 云厂商的合作伙伴计划普遍和持证人数挂钩。以 AWS 为例，服务合作伙伴的等级要求里明确规定了需要多少名持有 AWS 认证的技术人员，等级越高要求越多，其中还要有一定数量的专业级认证。对在集成商、MSP、咨询公司工作的人来说，证书直接关系到公司的资质，很多公司会报销考试费甚至把它写进考核。
-- **项目投标和驻场。** 有些项目在招标或驻场要求里会写明人员需持有对应厂商的认证。
+我最近做过一个类似的小实验。让一个模型按阿里云 ACA 的官方考纲写 300 道选择题，再让另一个模型在看不到答案的情况下独立作答，两边的答案 300 道全部一致。但对照阿里云官方文档逐题核对后，有 8 道题存在事实问题，比如：
 
-这些需求和 AI 能不能答题没有关系，短期内也不会消失。
+- 说 ESSD 云盘性能高于 SSD 云盘。按阿里云的性能表，SSD 云盘单盘最大 IOPS 是 25,000，而 ESSD PL0 是 10,000、ESSD Entry 是 6,000。
+- 说创建 NAT 网关后必须手动添加路由。现在 VPC 里创建第一个公网 NAT 网关时，系统会自动添加默认路由。
+- 列举 OSS 存储类型时漏了后来新增的“深度冷归档”。
 
-### 你得有能力判断 AI 的答案
+更有意思的是，这 8 道题里有 3 道，答题的模型在备注里其实指出了问题，比如 ESSD 那道，它写的是“PL0 的 IOPS 上限低于 SSD 云盘……但相对最合理”，然后照样选了那个有问题的选项。让它“作答”，它就做选择题该做的事：在给定选项里挑最说得过去的一个，而不是质疑题目本身。
 
-AI 给出的答案大多数时候是对的，问题在于它错的时候往往同样自信。
+这和亚马逊那项研究指向同一件事：AI 擅长在选项里挑答案，但对“这个说法在什么条件下不成立”不够敏感。而后者，恰恰是工作中最需要的能力。
 
-我们整理练习题时，让一个模型起草题目，再让另一个模型对照阿里云官方文档逐条核实，结果在几百道题里抓出了好几处过时的说法：
+## 二、厂商的应对：改考什么，而不是取消考试
 
-- 列举对象存储 OSS 的存储类型时漏掉了“深度冷归档”。现在 OSS 有五种存储类型。
-- 说 ESSD 云盘的性能高于 SSD 云盘。实际上 ESSD 分好几个性能级别，入门级 ESSD 的单盘性能上限反而低于 SSD 云盘。
-- 说创建 NAT 网关后还要手动添加路由。实际上在 VPC 里创建第一个公网 NAT 网关时，系统会自动在系统路由表里添加默认路由。
+### 微软：考试中可以查官方文档
 
-这些错误都不离谱，听起来完全合理。如果你对这些服务没有系统的了解，根本意识不到需要去核对。
+2023 年 8 月 22 日起，微软陆续在所有角色类和专项类认证考试中开放 Microsoft Learn 访问，同年 9 月中旬覆盖所有语言。考生在考试中可以打开一个窗口查阅 Microsoft Learn 的文档，但不能访问问答区、练习测评和其他网站，基础级考试和 GitHub 考试不开放。
 
-备考的过程，本质上是把一个领域的知识地图完整地过一遍：有哪些服务，每个服务的边界在哪里，几个相似的服务怎么区分。有了这张地图，才知道 AI 的答案哪里可能有问题、该问什么、该查哪份文档。**AI 让“记住答案”变得不重要，但让“判断答案”变得更重要了。**
+微软给的理由是提高认证的“可及性和与实际工作的相关性”。同时它强调了两点：一是“不改变出题方式”，题目仍然聚焦需要实际经验才能解决的场景；二是“就像计算器一样，考试时间不会延长”。微软的考试说明里说得更直接：这个功能不是让你每道题都去查的，“这是有意设计的”。
 
-### 考试本身在跟着变
+换句话说，微软承认了一个现实：工作中谁都可以查文档，记住所有细节已经不是重点。时间不延长，意味着你得知道该查什么、去哪里查，而这需要对整个服务体系有清楚的认识。
 
-云认证不是一成不变的题库，厂商在按照 AI 时代的工作方式调整考什么。
+### AWS：把 AI 写进考纲，增加考判断的题型和认证
 
-- AWS 在 2024 年推出了 AI Practitioner（AIF-C01）认证，考查 AI、机器学习和生成式 AI 的基础知识，提供简体中文考试。之后又推出了面向业务负责人和销售的 AI 认证。
-- 阿里云在 2026 年 4 月更新了云计算 ACA 认证的考纲。新版把产品知识压缩进一个领域，另外拿出约三成的分数考安全治理、大模型和成本架构：MaaS（模型即服务）被列为第四种服务模式，RAG 的基本流程、百炼和 PAI 的区别、FinOps 的成本治理理念都进了入门级考纲。
+AWS 这两年的调整更密集：
 
-换句话说，现在的认证考的已经不只是“云服务怎么用”，还包括“怎么在云上用好 AI”“怎么控制成本”。这些恰好是现在企业最关心的问题。
+- **2024 年 1 月**，宣布退役数据分析、数据库、SAP on AWS 三门专项认证，理由是“减少专项认证数量，加强基础级、助理级和专业级的认证”。同年 3 月推出数据工程师助理级（DEA-C01）。
+- **2024 年 7 月**，宣布新增排序题、匹配题和案例分析题，首先用在 AI Practitioner（AIF-C01）和机器学习工程师助理级（MLA-C01）。一位参与出题的专家形容这些题型能“超越简单的记忆”。
+- **2024 年 8 月**，AI Practitioner 和机器学习工程师助理级开放报名。
+- **2025 年 10 月**，宣布推出生成式 AI 开发者专业级（AIP-C01），机器学习专项认证在 2026 年 3 月底退役；安全专项新版（SCS-C03）专门增加了生成式 AI 和机器学习安全的内容。
+- **2026 年 9 月**，推出 AI Business Strategist（AIB-C01），面向推动 AI 落地的业务负责人。AWS 的说法是，这门考试通过企业场景考查“可迁移的业务判断”，AWS 服务只是背景，“不是考查的对象”。
+- **2026 年下半年**，几门主力考试相继改版：开发者助理级 DVA-C03 在 12 月 1 日上线，Kiro 和 Amazon Q 进入考纲，AWS 的原话是“AI 辅助开发已经是核心能力，而不是可选项”；解决方案架构师专业级 SAP-C03 在 11 月 17 日上线，新增 11 项生成式 AI 和 Agent 相关技能，考试变成 75 题、180 分钟。
 
-## 谁值得考，谁不必
+### Google Cloud 和阿里云
 
-**值得考的：**
+- Google Cloud 在 2025 年 5 月推出 Generative AI Leader 认证，定位是“首个面向非技术人员的生成式 AI 认证”，考生对象是经理、管理人员和战略负责人，考试费 99 美元。
+- 阿里云在 2026 年 4 月更新了云计算 ACA 的考纲，拿出约三成分数考安全治理、大模型和成本架构，MaaS、RAG、FinOps 都进了入门级考纲。
 
-- 转行或者刚工作，需要一个可验证的能力信号
-- 在乙方、集成商、MSP、售前岗位，公司资质或客户要求持证
-- 用云多年但知识零散，想系统地补一遍。考试是一个有明确范围和截止日期的学习计划，比“有空看看文档”有效得多
+### 这些变化说明什么
 
-**不必为了证书而考的：**
+把这些放在一起，方向很清楚：
 
-- 已经有大量线上架构经验，作品和项目足以说明能力的资深工程师。除非公司要求，否则时间花在项目上回报更高
-- 只是想多收集几个徽章。没有实际使用场景支撑的证书，在面试里很容易被几个追问问穿
+1. **AI 本身成了考点。** 不管是架构师、开发者还是入门认证，生成式 AI 都在进入考纲。现在考一张云认证，本身就是在学“怎么在云上用好 AI”。
+2. **考查重点从记忆转向判断。** 微软直接开放查文档，AWS 增加排序、匹配、案例题，还出了明确考“判断”的认证。
+3. **考试是在升级，而不是被淘汰。** 没有一家厂商因为 AI 能答题就取消认证，反而都在加认证、改考试。
 
-## AI 时代怎么备考
+需要说明的是，没有哪家厂商公开说过“因为 AI 能答题，所以我们改了考试”，上面是我根据这些调整做的归纳。
 
-既然要考，AI 是很好的辅助，但用法要对。
+另外，考场上用 AI 是明确禁止的。微软 2025 年更新的考试安全政策写明，考生必须在没有他人或任何实体（包括机器人、AI 助手）帮助的情况下完成考试，“以任何方式使用 AI”都属于违规，后果可能是永久禁考和吊销证书。考试机构也在加强检查：据韩国时报 2026 年 11 月的报道，Prometric 已开始检查考生的眼镜，以防智能眼镜作弊。
 
-1. **让 AI 讲题，不要让它替你做题。** 做错一道题后，让 AI 解释每个选项的适用场景，以及题干里哪个条件决定了答案。这比直接看答案记得牢。
-2. **让 AI 对比相似的服务。** “Kinesis 和 SQS 有什么区别”“ECS 和函数计算各适合什么”，这类对比是 AI 最擅长的，也是考试最常考的。
-3. **涉及具体能力的结论，回到官方文档核对。** 存储类型、计费方式、性能级别、默认行为，这些细节最容易过时。可以要求 AI 给出官方文档链接，然后自己点开确认。
-4. **注意版本。** 先看清楚自己考的是哪一版考纲，再判断资料是否适用。AWS 的 SAP 已经从 C02 换到 C03，阿里云 ACA 在 2026 年换了新版，网上很多资料和 AI 的回答还停留在旧版。
-5. **模拟考试仍然要做。** 考场里没有 AI。在规定时间内独立读完长题干、排除干扰项，这个能力只能靠练。
+## 三、证书在雇主那里还值多少
 
-## 结论
+### 合作伙伴计划：硬性门槛
 
-AI 让“记住很多云服务”这件事贬值了，但证书在求职筛选、公司资质、项目投标里的作用没有变；更重要的是，备考逼着你建立的那张知识地图，恰恰是判断 AI 答案对不对的基础。
+最没有争议的是云厂商的合作伙伴计划。以 AWS 服务合作伙伴为例，每个等级都要求公司有一定数量的持证人员：
 
-所以问题不是“还要不要考”，而是“为什么考”。有明确的用途，就值得考，而且可以借助 AI 考得更快；没有明确的用途，那就把时间花在真实的项目上。
+| 等级 | 基础级认证人数 | 技术认证人数 | 其中专业级或专项认证 |
+|---|---|---|---|
+| Select | 2 | 2 | 无要求 |
+| Advanced | 4 | 6 | 至少 3 |
+| Premier | 10 | 25 | 至少 10 |
+
+一家集成商想升到 Advanced，至少要有 3 个人持有专业级或专项证书。持证员工离职，公司的等级就可能受影响。这就是集成商、MSP、咨询公司普遍报销考试费、把证书写进绩效的原因，和 AI 能不能答题没有关系。
+
+### 雇主调查：普遍认可，但要看数据来源
+
+几份常被引用的调查：
+
+- **Pearson VUE 2025 年考生报告**（近 2.4 万名受访者）：32% 的人取得认证后加薪，其中近三成涨幅超过 20%；计划考 AI/机器学习认证的人，从 2022 年的 17% 增加到 2024 年的 35%。
+- **Pearson 2026 年雇主报告**（7 个国家的 505 名 IT 和人力资源负责人）：93% 认为员工认证带来了正回报；88% 预计未来 3 到 5 年认证会更重要；技能缺口最大的是 AI/机器学习（76%），其次是云（52%）。
+- **Skillsoft 2024 年 IT 技能与薪资报告**（5100 多名受访者）：97% 的 IT 决策者认为持证员工能带来额外价值；AI/机器学习是投资优先级最高的方向（47%），却是团队自评最弱的技能（34%）。
+
+这些数字有一个需要注意的地方：Pearson VUE 本身是考试服务商，Skillsoft 卖培训课程，都不是中立方。另一个视角来自薪酬咨询公司 Foote Partners 的数据（据 RCP Mag 2025 年 8 月的报道）：AI 相关**认证**的平均薪酬溢价是 8.1%，而没有认证、但有 AI **技能**的溢价是 15%。也就是说，市场最终付钱的是能力，证书是证明能力的一种方式，但不是唯一的方式。
+
+## 四、该怎么做
+
+**在集成商、MSP、咨询公司或售前岗位**
+
+- 考。证书直接关系到公司资质和投标，通常能报销，回报最确定。
+- 优先考公司合作伙伴等级里缺的那一类，专业级和专项认证最稀缺。
+
+**转行、应届或刚接触云**
+
+- 值得考一张助理级，比如 AWS SAA。它是简历上最容易验证的信号，备考过程也是一次系统学习。
+- 但证书只能帮你过初筛。面试官会追问实际经验，最好配一个能讲清楚的小项目。
+
+**已经有多年架构经验**
+
+- 除非公司或客户要求，证书带来的边际价值不大。时间花在项目上回报更高。
+- 如果正好想系统补一补 AI 相关的知识，新版 SAP-C03 或 AWS 的生成式 AI 开发者认证是一个有范围、有截止日期的学习计划。
+
+**准备考试的人，备考方式要变**
+
+- **用 AI 讲题，不要用它背答案。** 做错一道题后，让 AI 说明题干里哪个条件决定了答案，再把条件改一下，看答案会不会变。
+- **具体能力回官方文档核对。** 存储类型、性能级别、默认行为、产品名称，这几类细节最容易过时，开头实验里的错误全在这里面。
+- **先确认考纲版本。** SAP 已经从 C02 换到 C03，DVA 换到了 C03，阿里云 ACA 今年换了新版，网上很多资料和 AI 的回答还停留在旧版。
+- **按正式考试的题量和时长做模拟。** 考场上没有 AI，读题速度和时间分配只能靠练。
+
+## 结语
+
+AI 确实让“记住很多云服务”这件事贬值了，但厂商的应对不是取消认证，而是改考什么：允许查文档、把 AI 写进考纲、增加考判断的题型。证书在合作伙伴计划和招聘初筛里的门槛作用没有变。真正变的是备考的意义：以前是为了自己能答对，现在更多是为了能判断 AI 给的答案对不对，而这种判断只能建立在系统的知识上。
 
 ---
 
-我在做的云认证中文练习站 [Examify](https://examify.ddhigh.com/) 覆盖了 AWS（SAA、SAP、CLF、DEA）、Google Cloud（PCA）和阿里云（ACA），每道题都有中文解析，并对照官方考试指南核对过答案，每个题库都有免费试做题。题目仅供练习，不是官方真题。
+如果你正在备考，可以看看我做的云认证中文练习平台 [Examify](https://examify.ddhigh.com/)。目前覆盖 AWS（SAA、SAP、CLF、DEA）、Google Cloud（PCA）和阿里云（ACA），题目按官方考纲分领域整理，每题附中文解析，支持限时模拟考试和错题本，手机和电脑都能用。每个题库都有免费题，可以先试做。题目仅供练习，不是官方真题。
 
 ## 参考资料
 
-1. AWS，[AWS Services Partner Tiers](https://aws.amazon.com/cn/partners/services-tiers/)，各合作伙伴等级的持证人数要求
-2. AWS，[AWS Certified AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/)
-3. AWS Training and Certification Blog，Introducing AWS Certified AI Business Strategist
-4. 阿里云帮助中心，[阿里云云计算工程师 ACA 认证（2026 版）发布公告](https://help.aliyun.com/zh/document_detail/3031499.html)
-5. 阿里云，《阿里云认证云计算 ACA 考试大纲 V1》
+- tecRacer, [Can ChatGPT tackle the AWS certification challenge?](https://www.tecracer.com/blog/2023/01/can-chatgpt-tackle-the-aws-certification-challenge.html), 2023 年 1 月
+- Noever & Ciolino, [Professional Certification Benchmark Dataset: The First 500 Jobs For Large Language Models](https://arxiv.org/abs/2305.05377), arXiv, 2023 年 5 月
+- Amazon Science, [Rethinking MCQ Benchmarks: Mandatory Reasoning Evaluation Reveals Significant Performance Drops in Large Language Models](https://www.amazon.science/publications/rethinking-mcq-benchmarks-mandatory-reasoning-evaluation-reveals-significant-performance-drops-in-large-language-models), 2025 年
+- Microsoft Learn Blog, [Introducing a new resource for all role-based Microsoft Certification exams](https://techcommunity.microsoft.com/blog/microsoftlearnblog/introducing-a-new-resource-for-all-role-based-microsoft-certification-exams/3500870), 2023 年 8 月
+- Microsoft Learn, [Exam duration and exam experience](https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience)
+- Microsoft Learn, [Exam and assessment lab security policies](https://learn.microsoft.com/en-us/credentials/support/exam-and-assessment-lab-security-policies)
+- AWS Training and Certification Blog, [AWS Certification retirements and launches](https://aws.amazon.com/blogs/training-and-certification/aws-certification-retirements-and-launches/), 2024 年 1 月
+- AWS Training and Certification Blog, [New exam question types](https://aws.amazon.com/blogs/training-and-certification/aws-certification-new-exam-question-types/), 2024 年 7 月
+- AWS Training and Certification Blog, [AWS expands AI certification portfolio and updates security certification](https://aws.amazon.com/blogs/training-and-certification/big-news-aws-expands-ai-certification-portfolio-and-updates-security-certification/), 2025 年 10 月
+- AWS Training and Certification Blog, [Introducing AWS Certified AI Business Strategist](https://aws.amazon.com/blogs/training-and-certification/introducing-aws-certified-ai-business-strategist-built-for-the-people-who-scale-ai/), 2026 年 9 月
+- AWS Training and Certification Blog, [September 2026 new offerings](https://aws.amazon.com/blogs/training-and-certification/september-2026-new-offerings/), 2026 年 9 月
+- Google Cloud Blog, [New Google Cloud certification in generative AI](https://cloud.google.com/blog/topics/training-certifications/new-google-cloud-certification-in-generative-ai/), 2025 年 5 月
+- 阿里云帮助中心，[阿里云云计算工程师 ACA 认证（2026 版）发布公告](https://help.aliyun.com/zh/document_detail/3031499.html)
+- 阿里云帮助中心，[块存储性能](https://help.aliyun.com/zh/ecs/user-guide/block-storage-performance)
+- AWS, [AWS Services Partner Tiers](https://aws.amazon.com/partners/services-tiers/)
+- Pearson VUE, [Certifications fuel success in the age of AI](https://www.pearsonvue.com/us/en/about/news/2025/certifications-fuel-the-success-in-the-age-of-ai.html), 2025 年 4 月
+- Pearson, [2026 Value of IT Certification: Employer Report](https://www.pearson.com/content/dam/pearson-sites/shared/2026-value-of-it-certification-employer.pdf), 2026 年 4 月
+- Skillsoft, [IT Skills and Salary Report 2024](https://investor.skillsoft.com/news-events/press-releases/detail/413/skillsofts-new-it-skills-salary-report-highlights-trends), 2024 年 11 月
+- RCP Mag, [AI Skills vs. Certs in Salary Stakes](https://rcpmag.com/articles/2025/08/06/ai-skills-vs-certs-in-salary-stakes.aspx), 2025 年 8 月
+- The Korea Times, "From metal detectors to eyeglass checks, US exams confront AI cheating", 2026 年 11 月 17 日
