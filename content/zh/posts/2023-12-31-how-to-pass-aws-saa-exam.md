@@ -26,7 +26,9 @@ tags:
 
 ### 刷题
 
-除了课程学习，我还利用了一个 [AWS练习](https://aws.ddhigh.com/) 的刷题网站进行刷题练习。上面提供了800道SAA练习题目，可以免费体验100道，剩下的700道只需要一杯咖啡钱￥29.9即可解锁所有题目，覆盖了考试的各个知识领域。值得一提的是，我看到上面还有900道SAP的题目，不需要再额外解锁了，明年考SAP的时候还打算来这里刷题。
+除了课程学习，我还利用了一个刷题网站进行练习，覆盖了考试的各个知识领域。
+
+> 2026 年 12 月更新：这个刷题网站后来由我接手重做，改名 [Examify](https://examify.ddhigh.com/bank/1-aws-certified-solutions-architect-associate)。目前 SAA-C03 共 904 道练习题，全部有中文翻译和中文解析（正确选项为什么对、每个错误选项错在哪），每道题都按官方考试指南重新核对过答案，前 100 题免费，解锁全部 ¥29.9；同时备考 SAP 等多门认证可以选全站年卡 ¥49.9。题目仅供练习，不是官方真题。
 
 通过不断练习，我对考试的题型和难度有了更深入的理解，并提高了解题速度和准确性。以我个人经验来看，正确率达到90%就可以通过AWS SAA的考试。
 
@@ -34,7 +36,7 @@ tags:
 
 ### 实践
 
-AWS对新用户提供了一年免费的 [Free Tier套餐](https://aws.amazon.com/cn/free/)，可以免费体验绝大部分的AWS服务。
+AWS对新用户提供 [Free Tier免费套餐](https://aws.amazon.com/cn/free/)，可以免费体验大部分AWS服务（免费套餐的规则在 2025 年做过调整，以官网当前说明为准）。
 
 为了更好地理解和记忆AWS的各种服务和概念，我使用AWS的Free Tier进行了实际操作和部署。通过亲自动手实践，我深入了解了服务的具体用法和最佳实践。此外，我还参考了AWS官方文档，了解了服务的详细信息、最佳实践和使用案例。
 
@@ -52,5 +54,5 @@ AWS对新用户提供了一年免费的 [Free Tier套餐](https://aws.amazon.com
 
 + [AWS SAA官方课程](https://explore.skillbuilder.aws/learn/lp/1044/solutions-architect-knowledge-badge-readiness-path)
 + [AWS Free Tier](https://aws.amazon.com/cn/free/)
-+ [AWS练习题库](https://aws.ddhigh.com/)
++ [Examify 云认证练习题库](https://examify.ddhigh.com/)
 
