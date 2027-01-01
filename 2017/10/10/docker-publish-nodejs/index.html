@@ -30,7 +30,7 @@
 </span></span></span></code></pre></div><p>指令解释一下</p><ol><li>指定模板镜像</li><li>维护者信息，这是本人写的，所以署名为本人</li><li>环境变量定义</li><li>复制宿主机当前目录的sources.list到docker中的/etc/apt目录用来替换默认的Ubuntu源</li><li>更新apt并安装必要软件</li><li>从淘宝镜像站下载nodejs二进制版本</li><li>解压并移动到/opt/node目录</li><li>创建应用目录，并把宿主机当前文件夹下的所有文件拷贝到docker景象中</li><li>使用淘宝镜像安装npm包</li><li>启动APP</li></ol><h2 id=build镜像>build镜像</h2><pre tabindex=0><code>docker build -t demo .
 </code></pre><p>运行完毕后就可以使用<em>docker images</em>查看镜像了</p><h2 id=启动容器>启动容器</h2><pre tabindex=0><code>docker run -d -p 127.0.0.1:7001:80 demo
 </code></pre><p>这时候容器已经启动，并通过端口转发监听在宿主机的7001端口上，配合nginx做反向代理就可以部署一个公网应用了。
-不管你容器中部署何种版本的NodeJs都不会对宿主机造成影响，这点很重要。</p></section><nav class=post-nav><a class=post-nav-prev href=/2017/09/14/nginx-alias-root/><small>← 上一篇</small><span>Nginx alias和root指令</span></a><a class=post-nav-next href=/2017/10/15/contributing-to-definitelytyped-step-by-step/><small>下一篇 →</small><span>从零开始向DefinitelyTyped贡献代码</span></a></nav></article></div><footer class=footer><p>&copy; 2014 - 2026 <a href=https://www.ddhigh.com>Lei Xia · 工程笔记</a>
+不管你容器中部署何种版本的NodeJs都不会对宿主机造成影响，这点很重要。</p></section><nav class=post-nav><a class=post-nav-prev href=/2017/09/14/nginx-alias-root/><small>← 上一篇</small><span>Nginx alias和root指令</span></a><a class=post-nav-next href=/2017/10/15/contributing-to-definitelytyped-step-by-step/><small>下一篇 →</small><span>从零开始向DefinitelyTyped贡献代码</span></a></nav></article></div><footer class=footer><p>&copy; 2014 - 2027 <a href=https://www.ddhigh.com>Lei Xia · 工程笔记</a>
 Powered by
 <a href=https://gohugo.io/ rel=noopener target=_blank>Hugo️️</a>
 <a href=https://github.com/guangzhengli/hugo-theme-ladder rel=noopener target=_blank>Ladder</a>

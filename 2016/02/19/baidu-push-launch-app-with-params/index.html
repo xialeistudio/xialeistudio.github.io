@@ -15,7 +15,7 @@
 </span></span><span style=display:flex><span>
 </span></span><span style=display:flex><span>Log.<span style=color:#a6e22e>d</span>(TAG, <span style=color:#e6db74>&#34;start app&#34;</span>);
 </span></span><span style=display:flex><span>context.<span style=color:#a6e22e>getApplicationContext</span>().<span style=color:#a6e22e>startActivity</span>(intent);
-</span></span></code></pre></div><p>需要注意的是，针对不同的应用状态，MainActivity中触发的方法也不同：</p><ul><li>应用进程不存在时,onCreate被调用</li><li>应用进程存在，不管是不是在前台，onNewIntent被调用</li></ul><p>针对以上状态，合理的使用onCreate和onNewIntent就可以在任何时候呆参数启动APP了。</p></section><nav class=post-nav><a class=post-nav-prev href=/2016/02/16/mamp-install-php-extension/><small>← 上一篇</small><span>MAMP下使用pecl安装PHP扩展</span></a><a class=post-nav-next href=/2016/03/02/android-pick-image-return-image-path/><small>下一篇 →</small><span>android选择图片返回统一图片地址</span></a></nav></article></div><footer class=footer><p>&copy; 2014 - 2026 <a href=https://www.ddhigh.com>Lei Xia · 工程笔记</a>
+</span></span></code></pre></div><p>需要注意的是，针对不同的应用状态，MainActivity中触发的方法也不同：</p><ul><li>应用进程不存在时,onCreate被调用</li><li>应用进程存在，不管是不是在前台，onNewIntent被调用</li></ul><p>针对以上状态，合理的使用onCreate和onNewIntent就可以在任何时候呆参数启动APP了。</p></section><nav class=post-nav><a class=post-nav-prev href=/2016/02/16/mamp-install-php-extension/><small>← 上一篇</small><span>MAMP下使用pecl安装PHP扩展</span></a><a class=post-nav-next href=/2016/03/02/android-pick-image-return-image-path/><small>下一篇 →</small><span>android选择图片返回统一图片地址</span></a></nav></article></div><footer class=footer><p>&copy; 2014 - 2027 <a href=https://www.ddhigh.com>Lei Xia · 工程笔记</a>
 Powered by
 <a href=https://gohugo.io/ rel=noopener target=_blank>Hugo️️</a>
 <a href=https://github.com/guangzhengli/hugo-theme-ladder rel=noopener target=_blank>Ladder</a>

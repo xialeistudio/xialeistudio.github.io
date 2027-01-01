@@ -92,7 +92,7 @@ esac
 + on-failure：非正常退出时（退出状态码非0），包括被信号终止和超时，才会重启
 + on-abnormal：只有被信号终止和超时，才会重启
 + on-abort：只有在收到没有捕捉到的信号终止时，才会重启
-+ on-watchdog：超时退出，才会重启</p><h3 id=install>Install</h3><p>systemd装载规则定义</p><ul><li>WantedBy 将被谁装载，本例中使用multi-user.target，最终服务将通过软链接到<code>/etc/systemd/system/multi-user.target.wants</code>目录</li><li>Alias 服务别名，可以通过 <code>systemctl 服务别名 restart</code> 之类的来操作</li></ul><h2 id=写在最后>写在最后</h2><p>是时候通过systemd改写init.d的服务了，有必要的话可以连pm2守护的进程都交给systemd来处理。</p></section><nav class=post-nav><a class=post-nav-prev href=/2019/02/26/c-php-simple-z-val-example/><small>← 上一篇</small><span>c语言实现简单版的php z_val结构体</span></a><a class=post-nav-next href=/2019/05/14/use-closure-in-transaction/><small>下一篇 →</small><span>在事务中使用闭包函数简化开发</span></a></nav></article></div><footer class=footer><p>&copy; 2014 - 2026 <a href=https://www.ddhigh.com>Lei Xia · 工程笔记</a>
++ on-watchdog：超时退出，才会重启</p><h3 id=install>Install</h3><p>systemd装载规则定义</p><ul><li>WantedBy 将被谁装载，本例中使用multi-user.target，最终服务将通过软链接到<code>/etc/systemd/system/multi-user.target.wants</code>目录</li><li>Alias 服务别名，可以通过 <code>systemctl 服务别名 restart</code> 之类的来操作</li></ul><h2 id=写在最后>写在最后</h2><p>是时候通过systemd改写init.d的服务了，有必要的话可以连pm2守护的进程都交给systemd来处理。</p></section><nav class=post-nav><a class=post-nav-prev href=/2019/02/26/c-php-simple-z-val-example/><small>← 上一篇</small><span>c语言实现简单版的php z_val结构体</span></a><a class=post-nav-next href=/2019/05/14/use-closure-in-transaction/><small>下一篇 →</small><span>在事务中使用闭包函数简化开发</span></a></nav></article></div><footer class=footer><p>&copy; 2014 - 2027 <a href=https://www.ddhigh.com>Lei Xia · 工程笔记</a>
 Powered by
 <a href=https://gohugo.io/ rel=noopener target=_blank>Hugo️️</a>
 <a href=https://github.com/guangzhengli/hugo-theme-ladder rel=noopener target=_blank>Ladder</a>

@@ -8,7 +8,7 @@
 </code></pre><p>而且不会显示trace信息，导致无从查错，经过google发现，需要监听进程的<code>unhandledRejection</code>事件，才能显示trace信息</p><div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-javascript data-lang=javascript><span style=display:flex><span><span style=color:#a6e22e>process</span>.<span style=color:#a6e22e>on</span>(<span style=color:#e6db74>&#39;unhandledRejection&#39;</span>, (...<span style=color:#a6e22e>params</span>) =&gt; {
 </span></span><span style=display:flex><span>  <span style=color:#a6e22e>console</span>.<span style=color:#a6e22e>log</span>(<span style=color:#a6e22e>params</span>);
 </span></span><span style=display:flex><span>});
-</span></span></code></pre></div></section><nav class=post-nav><a class=post-nav-prev href=/2017/05/24/nginx-proxy-websocket-cors/><small>← 上一篇</small><span>nginx反向代理websocket支持跨域</span></a><a class=post-nav-next href=/2017/06/24/rsa-in-node-php/><small>下一篇 →</small><span>使用RSA在PHP和NodeJs中进行加密数据通信</span></a></nav></article></div><footer class=footer><p>&copy; 2014 - 2026 <a href=https://www.ddhigh.com>Lei Xia · 工程笔记</a>
+</span></span></code></pre></div></section><nav class=post-nav><a class=post-nav-prev href=/2017/05/24/nginx-proxy-websocket-cors/><small>← 上一篇</small><span>nginx反向代理websocket支持跨域</span></a><a class=post-nav-next href=/2017/06/24/rsa-in-node-php/><small>下一篇 →</small><span>使用RSA在PHP和NodeJs中进行加密数据通信</span></a></nav></article></div><footer class=footer><p>&copy; 2014 - 2027 <a href=https://www.ddhigh.com>Lei Xia · 工程笔记</a>
 Powered by
 <a href=https://gohugo.io/ rel=noopener target=_blank>Hugo️️</a>
 <a href=https://github.com/guangzhengli/hugo-theme-ladder rel=noopener target=_blank>Ladder</a>

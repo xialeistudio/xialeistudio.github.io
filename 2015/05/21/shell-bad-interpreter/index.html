@@ -12,7 +12,7 @@
 </span></span><span style=display:flex><span>/usr/local/php/bin/php^M: bad interpreter: No such file or directory
 </span></span></code></pre></div><p>原因是你的文本以DOS文件形式保存，导致文件头有不可见字符，导致bash shell无法解析。</p><h2 id=解决办法>解决办法</h2><div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-bash data-lang=bash><span style=display:flex><span>yum install dos2unix -y
 </span></span><span style=display:flex><span>dos2unix test.php
-</span></span></code></pre></div><p>再执行就没问题了</p></section><nav class=post-nav><a class=post-nav-prev href=/2015/05/17/svg-loading/><small>← 上一篇</small><span>svg制作loading</span></a><a class=post-nav-next href=/2015/05/29/shell-to-install-memached-on-lnmp/><small>下一篇 →</small><span>lnmp一键安装memcached的shell脚本</span></a></nav></article></div><footer class=footer><p>&copy; 2014 - 2026 <a href=https://www.ddhigh.com>Lei Xia · 工程笔记</a>
+</span></span></code></pre></div><p>再执行就没问题了</p></section><nav class=post-nav><a class=post-nav-prev href=/2015/05/17/svg-loading/><small>← 上一篇</small><span>svg制作loading</span></a><a class=post-nav-next href=/2015/05/29/shell-to-install-memached-on-lnmp/><small>下一篇 →</small><span>lnmp一键安装memcached的shell脚本</span></a></nav></article></div><footer class=footer><p>&copy; 2014 - 2027 <a href=https://www.ddhigh.com>Lei Xia · 工程笔记</a>
 Powered by
 <a href=https://gohugo.io/ rel=noopener target=_blank>Hugo️️</a>
 <a href=https://github.com/guangzhengli/hugo-theme-ladder rel=noopener target=_blank>Ladder</a>

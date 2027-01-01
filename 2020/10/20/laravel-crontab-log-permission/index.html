@@ -10,7 +10,7 @@
 </span></span><span style=display:flex><span>(CRON) ERROR chdir failed (/home/www): No such file or directory
 </span></span></code></pre></div><p>可以看到，定时任务确实有执行，但是执行出错。出现这个问题的原因是<code>www 用户没有主目录</code>。</p><p>解决方案如下：</p><ol><li>新建<code>/home/www</code>目录</li><li>将<code>/home/www</code>的用户属主改为<code>www</code>用户</li></ol><p>相关命令如下：</p><pre tabindex=0><code>mkdir /home/www
 chown -R www:www /home/www
-</code></pre><p>后续执行没有再出现错误。</p></section><nav class=post-nav><a class=post-nav-prev href=/2020/08/20/golang-http-captcha-example/><small>← 上一篇</small><span>Golang Http 验证码示例</span></a><a class=post-nav-next href=/2021/01/12/golang-halia-get-started/><small>下一篇 →</small><span>Golang组件化网络服务器框架Halia指南</span></a></nav></article></div><footer class=footer><p>&copy; 2014 - 2026 <a href=https://www.ddhigh.com>Lei Xia · 工程笔记</a>
+</code></pre><p>后续执行没有再出现错误。</p></section><nav class=post-nav><a class=post-nav-prev href=/2020/08/20/golang-http-captcha-example/><small>← 上一篇</small><span>Golang Http 验证码示例</span></a><a class=post-nav-next href=/2021/01/12/golang-halia-get-started/><small>下一篇 →</small><span>Golang组件化网络服务器框架Halia指南</span></a></nav></article></div><footer class=footer><p>&copy; 2014 - 2027 <a href=https://www.ddhigh.com>Lei Xia · 工程笔记</a>
 Powered by
 <a href=https://gohugo.io/ rel=noopener target=_blank>Hugo️️</a>
 <a href=https://github.com/guangzhengli/hugo-theme-ladder rel=noopener target=_blank>Ladder</a>
